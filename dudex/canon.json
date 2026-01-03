@@ -1,0 +1,13 @@
+{
+  "canon_version": "1.0",
+  "description": "{\"project\":{\"name\":\"motoparts hub\",\"type\":\"web_app\",\"framework\":\"nextjs\",\"language\":\"typescript\"},\"description\":\"an online shop for high-quality motorcycle parts.\",\"features\":[\"shopping cart\",\"payment integration\",\"product categories\",\"search\",\"user accounts\",\"admin panel\"],\"pages\":[\"home\",\"products\",\"product details\",\"cart\",\"checkout\",\"about\",\"contact\"],\"styling\":{\"framework\":\"tailwind\"}}",
+  "project": {
+    "framework": "nextjs",
+    "language": "typescript",
+    "name": "motoparts hub 20260104a",
+    "type": "web_app"
+  },
+  "styling": {
+    "framework": "tailwind"
+  }
+}
